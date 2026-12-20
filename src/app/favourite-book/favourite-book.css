@@ -1,0 +1,29 @@
+.favBook {
+    display: flex;
+    box-sizing: border-box;
+    width: 500px;
+    background-color: #e89898;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.favBook h2 {
+    text-align: center;
+    color: #ffffff;
+}
+
+.favBook p strong {
+    color: #ffffff;
+}
+
+.favBook p {
+    margin: 5px 0;
+    color: #060606;
+}
+
+.favBook img {
+    border-radius: 5px;
+    float: right;
+}
